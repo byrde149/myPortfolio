@@ -1,5 +1,5 @@
 export const personalInfo = {
-  name: "Alex Morgan",
+  name: "Lucas Richmond",
   title: "Senior Data Analyst & BI Developer",
   subtitle:
     "I transform complex data into actionable insights that drive business growth. With deep expertise in SQL, Power BI, and Tableau, I design dashboards and analytics solutions that deliver measurable value—from reducing reporting time to uncovering revenue opportunities.",
